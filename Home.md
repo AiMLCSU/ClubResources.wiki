@@ -1,13 +1,13 @@
 Welcome to the Club Resources wiki! Below are some useful resources for those interested in AI/ML
 
 ## Educational Resources: 
-1) Best [Account](https://www.youtube.com/@statquest) for understanding ML/AI theory
+1) Best account, [statquest](https://www.youtube.com/@statquest) for understanding ML/AI theory
 2) Best [Video](https://www.youtube.com/watch?v=Gv9_4yMHFhI&list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF) to start with
-3) Best [Account](https://www.youtube.com/@3blue1brown) for developing intuition regarding various math concepts related to AI/ML
+3) Best account, [3blue1brown](https://www.youtube.com/@3blue1brown), for developing intuition regarding various math concepts related to AI/ML
 4) A few different math accounts that will be useful for prerequisite math courses for AI/ML: [MathSorcerer](https://www.youtube.com/@TheMathSorcerer/featured), [BlackPenRedPen](https://www.youtube.com/@blackpenredpen), [OrganicChemistryTutor](https://www.youtube.com/@TheOrganicChemistryTutor)
 
 ## Computational Resources:
-1) Possibly best free [option](https://colab.research.google.com/)
-2) Reasonably cheap, user-friendly [option](https://www.paperspace.com/)
-3) Best for resume and high-scale applications [option](https://aws.amazon.com/lambda/)
+1) Possibly best free [GoogleColab](https://colab.research.google.com/)
+2) Reasonably cheap, user-friendly [Paperspace](https://www.paperspace.com/)
+3) Best for resume and high-scale applications [AWS-Lambda](https://aws.amazon.com/lambda/)
 
